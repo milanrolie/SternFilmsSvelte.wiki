@@ -31,5 +31,7 @@ Onderzoek
  - videos hosten exterene website 
  - fallback voor verschillende devices
 
+Om uit te zoeken welk format videos het beste is voor ons project ben ik opzoek gegaan naar de verschillen, op deze [website](https://target-video.com/best-video-file-formats/#:~:text=MP4%20and%20WMV%20are%20the,are%20compatible%20with%20most%20browsers.) wordt uitgelegd wat de verschillen zijn en wat het beste is.
+
 
 
