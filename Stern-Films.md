@@ -1,1 +1,6 @@
-qwerty
+## Gesprek met de klant
+
+
+### Obstakels
+
+### 
