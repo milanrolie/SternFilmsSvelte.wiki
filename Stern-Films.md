@@ -3,6 +3,8 @@
 Wij hebben met de
 
 
-### Obstakels
+### Knelpunten
+De klant 
+
 
 ### 
