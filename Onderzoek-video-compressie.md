@@ -33,7 +33,16 @@ Onderzoek
 
 Om uit te zoeken welk format videos het beste is voor ons project ben ik opzoek gegaan naar de verschillen, op deze [website](https://target-video.com/best-video-file-formats/#:~:text=MP4%20and%20WMV%20are%20the,are%20compatible%20with%20most%20browsers.) wordt uitgelegd wat de verschillen zijn en wat het beste is. Omdat verschillende browsers niet alle formaten ondersteunen is het verstandig om meerdere formaten videos in de cms te zetten, zoals webm, mp4 en mov. Door een fallback te schrijven voor de videos kan er altijd een video worden geladen.
 
-Op deze [pagina](https://videojs.com/html5-video-support/) heb ik gevonden welke formaten worden ondersteund bij welke browsers
+Op deze [pagina](https://videojs.com/html5-video-support/) heb ik gevonden welke formaten worden ondersteund bij welke browsers. Dit een manier om een fallback te schrijven:
+
+```html
+<video controls>
+  <source src="video.mp4" type="video/mp4">
+  <source src="video.webm" type="video/webm">
+  <source src="video.ogv" type="video/ogg">
+  Your browser does not support the video tag.
+</video>
+```
 
 
 
