@@ -19,9 +19,11 @@ Hier kun je per aangeleverd bestandstype zien hoe klein de video's zijn geworden
 ## Verschil in kwaliteit
 
 <img width="688" alt="image" src="https://github.com/milanrolie/SternFilmsSvelte/assets/112857190/a65655f1-e099-406d-84f9-ace1fdbe7273">
+
 _Gecomprimeerde mp4_
 
-<img width="664" alt="image" src="https://github.com/milanrolie/SternFilmsSvelte/assets/112857190/ca744fad-26fc-4c0e-a9b3-2521105aa499">
+<img width="545" alt="image" src="https://github.com/milanrolie/SternFilmsSvelte/assets/112857190/3153e62b-398a-47a7-9814-b3d2ec5cb496">
+
 _WebM_
 
 
