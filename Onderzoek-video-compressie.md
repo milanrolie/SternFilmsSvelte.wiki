@@ -26,6 +26,10 @@ _Gecomprimeerde mp4_
 
 _WebM_
 
+Onderzoek
+ - File formaat 
+ - videos hosten exterene website 
+ - fallback voor verschillende devices
 
 
 
